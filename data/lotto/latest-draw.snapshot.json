@@ -1,21 +1,21 @@
 {
   "returnValue": "success",
-  "drwNo": 1249,
-  "drwNoDate": "2026-11-07",
+  "drwNo": 1250,
+  "drwNoDate": "2026-11-14",
   "numbers": [
-    2,
-    11,
-    16,
-    25,
-    34,
-    35
+    1,
+    5,
+    18,
+    23,
+    27,
+    28
   ],
-  "bonus": 14,
-  "firstWinnerCount": 14,
-  "firstWinamnt": 2025045509,
-  "secondWinamnt": 50807594,
-  "thirdWinamnt": 1331016,
+  "bonus": 8,
+  "firstWinnerCount": 9,
+  "firstWinamnt": 3103164459,
+  "secondWinamnt": 46547467,
+  "thirdWinamnt": 1491906,
   "fourthWinamnt": 50000,
   "fifthWinamnt": 5000,
-  "snapshotAt": "2026-11-07T20:42:27.581Z"
+  "snapshotAt": "2026-11-14T21:09:27.062Z"
 }
