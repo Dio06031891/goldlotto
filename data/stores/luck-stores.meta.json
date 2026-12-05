@@ -1,10 +1,10 @@
 {
   "source": "dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
-  "syncedAt": "2026-11-28T22:41:54.458Z",
+  "syncedAt": "2026-12-05T22:56:56.904Z",
   "fromDrwNo": 262,
-  "toDrwNo": 1252,
-  "storeCount": 4524,
-  "drawsProcessed": 1201,
+  "toDrwNo": 1253,
+  "storeCount": 4529,
+  "drawsProcessed": 1202,
   "drawsFailed": [
     482,
     483,
